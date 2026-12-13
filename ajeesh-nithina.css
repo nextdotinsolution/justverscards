@@ -1,0 +1,145 @@
+/* ==========================================================================
+   AJEESH & NITHINA — CUSTOM OVERRIDES FOR DEMO-6 CAP BLANC THEME
+   Wedding Reception · Sunday, 14 February 2027 · TKB Auditorium, Malappuram
+   ========================================================================== */
+
+/* Cameo Portrait Positioning for Full-Height 3:4 Photo Inside Oval Frame */
+.cameo-photo-base {
+    object-position: 48% center;
+}
+
+/* Single-Event Riviera Cartouche Layout Balance (Wedding Reception Only) */
+.riviera-cartouche-overlay.single-event-overlay {
+    justify-content: space-evenly;
+    padding-top: clamp(6px, 1.5cqi, 12px);
+    padding-bottom: clamp(6px, 1.5cqi, 12px);
+}
+
+.single-event-overlay .cartouche-header-group {
+    margin-top: clamp(4px, 1cqi, 10px);
+}
+
+.single-event-overlay .cartouche-event-block {
+    gap: clamp(3px, 0.8cqi, 6px);
+}
+
+.single-event-overlay .cartouche-date-number {
+    font-size: clamp(34px, 9.8cqi, 48px);
+}
+
+.single-event-overlay .cartouche-venue-title {
+    font-size: clamp(24px, 6.4cqi, 33px);
+    margin-top: clamp(3px, 0.7cqi, 6px);
+}
+
+.single-event-overlay .cartouche-venue-location {
+    white-space: normal;
+    line-height: 1.35;
+    max-width: 92%;
+}
+
+.single-event-overlay .cartouche-time-highlight {
+    font-size: clamp(12.5px, 3.5cqi, 17px);
+    margin-top: clamp(2px, 0.6cqi, 5px);
+}
+
+.single-event-overlay .cartouche-event-links {
+    margin-top: clamp(6px, 1.4cqi, 10px);
+}
+
+/* Clickable Contact Phone Numbers Inside Cartouche Card */
+.cartouche-contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(5px, 1.4cqi, 9px);
+    margin-top: clamp(4px, 1cqi, 7px);
+}
+
+.cartouche-phone-link {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(3px, 0.8cqi, 4px);
+    font-family: 'Cinzel', var(--font-sans), serif;
+    font-size: clamp(8px, 2.2cqi, 10.5px);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #364B2E;
+    text-decoration: none;
+    padding: clamp(2.5px, 0.6cqi, 4px) clamp(7px, 1.8cqi, 10px);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.86);
+    border: 1px solid rgba(140, 99, 24, 0.28);
+    transition: all 0.25s ease;
+    line-height: 1.1;
+}
+
+.cartouche-phone-link:hover {
+    background: #2D3E25;
+    color: #FFFFFF;
+    border-color: #2D3E25;
+}
+
+.cartouche-phone-svg {
+    width: clamp(8.5px, 2.2cqi, 11px);
+    height: clamp(8.5px, 2.2cqi, 11px);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+/* Schedule Contact & Directions Links */
+.timeline-contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.timeline-contact-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--cap-olive);
+    text-decoration: none;
+    background: var(--cap-blue-soft);
+    border: 1px solid rgba(130, 169, 195, 0.45);
+    padding: 5px 11px;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+}
+
+.timeline-contact-pill:hover {
+    background: var(--cap-olive);
+    color: #FFFFFF;
+    border-color: var(--cap-olive);
+}
+
+.timeline-contact-svg {
+    width: 12px;
+    height: 12px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+/* Lineage Spacing Adjustments Without Address Blocks */
+.lineage-person-block .lineage-couple-script-name {
+    margin-bottom: 4px;
+}
+
+.lineage-person-block .lineage-parentage-line {
+    margin-top: 2px;
+}
+

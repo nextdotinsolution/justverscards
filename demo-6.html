@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Wedding Invitation | Arjun Menon &amp; Devika Nair | 23 May 2027</title>
+    <meta name="description"
+        content="Wedding Invitation: Solemnization of the Marriage between Arjun Menon (S/o Mr. Ramachandran Menon &amp; Mrs. Geetha Ramachandran) and Devika Nair (D/o Dr. Venugopal Nair &amp; Mrs. Radhika Venugopal) on Sunday, 23 May 2027. Auspicious Muhurtham between 09:45 AM and 10:30 AM. Wedding Reception on Saturday, 22 May 2027 from 06:00 PM to 10:30 PM at Lulu Bolgatty International Convention Centre, Kochi.">
+    <meta name="keywords"
+        content="Wedding Invitation, Arjun Menon, Devika Nair, Lulu Bolgatty, Grand Hyatt Kochi, Digital Wedding Invitation, Kerala Hindu Wedding, Cap Blanc">
+    <meta name="author" content="Arjun &amp; Devika">
+
+    <!-- Open Graph Meta Tags for WhatsApp, iMessage, Instagram, and Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wedding Invitation | Arjun Menon &amp; Devika Nair | 23 May 2027">
+    <meta property="og:description"
+        content="Wedding Invitation: Solemnization of the Marriage between Arjun Menon &amp; Devika Nair on Sunday, 23 May 2027 at Lulu Bolgatty International Convention Centre, Kochi. Wedding Reception on Saturday, 22 May 2027.">
+    <meta property="og:image" content="assets/cards/Elegant Wedding Invitation Smartphone Mockup.png">
+    <meta property="og:image:secure_url" content="assets/cards/Elegant Wedding Invitation Smartphone Mockup.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1600">
+    <meta property="og:image:alt" content="Wedding Invitation | Arjun Menon &amp; Devika Nair">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wedding Invitation | Arjun Menon &amp; Devika Nair | 23 May 2027">
+    <meta name="twitter:description"
+        content="Wedding Invitation: Solemnization of the Marriage between Arjun Menon &amp; Devika Nair on Sunday, 23 May 2027 at Lulu Bolgatty International Convention Centre, Kochi. Wedding Reception on Saturday, 22 May 2027.">
+    <meta name="twitter:image" content="assets/cards/Elegant Wedding Invitation Smartphone Mockup.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/justversemainlogo.png">
+    <link rel="shortcut icon" type="image/png" href="assets/justversemainlogo.png">
+    <link rel="apple-touch-icon" href="assets/justversemainlogo.png">
+
+    <!-- Typography: Google Fonts & Cap Blanc Typekit Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Pinyon+Script&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/niy7fdy.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="demo-6.css">
+</head>
+
+<body class="cap-blanc-theme">
+
+    <!-- Ambient Falling Petals Canvas Overlay -->
+    <canvas id="petals-canvas" class="petals-canvas" aria-hidden="true"></canvas>
+
+    <!-- Background Romantic Music Track -->
+    <audio id="bg-audio" src="assets/amal-lakshmi/wedding-music.mp3" preload="auto" loop></audio>
+
+    <!-- Floating Romantic Music Toggle Button -->
+    <button type="button" id="audio-toggle-btn" class="audio-toggle-btn" aria-label="Play Music">
+        <svg class="audio-icon" viewBox="0 0 24 24">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path class="audio-wave wave-1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path class="audio-wave wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <!-- ======================================================================
+         CINEMATIC INTRO: ENVELOPE OVERLAY & UNVEIL SEQUENCE (PORCELAIN BLANC)
+         ====================================================================== -->
+    <div id="weiOverlay">
+        <div class="wei-envelope-stage">
+            <img id="weiImg" src="assets/amal-lakshmi/envelope-cover-blanc.png"
+                alt="Wedding Invitation - Arjun Menon &amp; Devika Nair" draggable="false">
+            <div id="weiTapWrap" class="wei-tap-center">
+                <div class="wei-tap-badge">
+                    <span class="wei-tap-sparkle">✦</span>
+                    <span class="wei-tap-label">Tap to open</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Opening Layer -->
+    <div id="weiVideoWrap">
+        <video id="weiVideo" src="assets/amal-lakshmi/envelope-intro-blanc.mp4" muted playsinline
+            preload="auto"></video>
+        <button id="weiSkipBtn" class="wei-skip-btn">Skip &rarr;</button>
+    </div>
+
+    <!-- ======================================================================
+         STAGE 2: MAIN INVITATION (STANDALONE DEMO LAYOUT)
+         ====================================================================== -->
+    <main id="main-content" class="mobile-wrapper" tabindex="-1">
+
+        <!-- SECTION 1: WATERCOLOR FLORAL ARCHWAY HERO (LIVING ANIMATED VIDEO) -->
+        <section id="hero" class="cap-section hero-archway-section" aria-label="Welcome">
+            <div class="archway-background-wrap" aria-hidden="true">
+                <!-- Video with moving clouds, swaying pine & palm leaves, and rippling water pool -->
+                <video id="hero-archway-video" class="archway-bg-video"
+                    src="assets/amal-lakshmi/hero-archway-optimized.mp4"
+                    poster="assets/amal-lakshmi/archway-hero.jpg" playsinline webkit-playsinline muted loop autoplay
+                    preload="auto"></video>
+            </div>
+
+            <div class="hero-typography-center">
+                <p class="hero-eyebrow-caps fade-in-down">WE'RE GETTING MARRIED</p>
+
+                <div class="hero-names-block">
+                    <h1 class="hero-couple-name groom-hero-name left-name-slide">Arjun Menon</h1>
+                    <span class="hero-ampersand-sign ampersand-pop">&amp;</span>
+                    <h2 class="hero-couple-name bride-hero-name right-name-slide">Devika Nair</h2>
+                </div>
+
+                <div class="hero-date-cluster fade-in-up">
+                    <span class="hero-date-day">23</span>
+                    <span class="hero-date-month">MAY</span>
+                    <span class="hero-date-year">2027</span>
+                </div>
+
+                <p class="hero-venue-hint fade-in-up">Lulu Bolgatty<br>Grand Hyatt Kochi</p>
+            </div>
+
+            <!-- Discover Chevron Button -->
+            <a href="#countdown" class="hero-discover-btn" id="btn-discover" aria-label="Discover Wedding Details">
+                <span class="discover-text">DISCOVER</span>
+                <svg class="discover-chevron" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </a>
+        </section>
+
+        <!-- SECTION 2: ROCOCO CARTOUCHE COUNTDOWN & FAMILY BLESSINGS -->
+        <section id="countdown" class="cap-section countdown-lineage-section">
+
+            <!-- Authentic Cap Blanc Rococo Watercolor Cartouche Frame -->
+            <div class="cartouche-countdown-wrapper">
+                <img src="assets/amal-lakshmi/countdown-frame-authentic.png" alt="Countdown frame"
+                    class="cartouche-frame-art" fetchpriority="high">
+
+                <div class="cartouche-content-overlay">
+                    <h3 class="cartouche-title-script">Countdown</h3>
+                    <p class="cartouche-target-label">UNTIL 23 MAY 2027</p>
+
+                    <!-- Exact 3-Column Countdown (DAYS | HOURS | MINUTES) -->
+                    <div class="countdown-display-grid">
+                        <div class="countdown-unit-box">
+                            <span id="cnt-days" class="cnt-number">00</span>
+                            <span class="cnt-tag">DAYS</span>
+                        </div>
+                        <div class="cnt-vertical-line" aria-hidden="true"></div>
+                        <div class="countdown-unit-box">
+                            <span id="cnt-hours" class="cnt-number">00</span>
+                            <span class="cnt-tag">HOURS</span>
+                        </div>
+                        <div class="cnt-vertical-line" aria-hidden="true"></div>
+                        <div class="countdown-unit-box">
+                            <span id="cnt-minutes" class="cnt-number">00</span>
+                            <span class="cnt-tag">MINUTES</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Watercolor Floral Garland Frieze (Hydrangeas & Orchids) -->
+            <div class="floral-garland-wrap" aria-hidden="true">
+                <svg viewBox="0 0 1018 294" class="floral-garland-svg-canvas" preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true">
+                    <image href="assets/amal-lakshmi/floral-garland-frieze.png" width="1018" height="294" />
+                </svg>
+            </div>
+
+            <!-- WARM BLESSING & WELCOME SECTION -->
+            <div class="welcome-scratch-header">
+                <h2 class="welcome-script-heading">We're so happy to celebrate<br>this day with you.</h2>
+                <p class="welcome-lead-subtext">Having you with us means the world. We can't wait to welcome you to
+                    Lulu Bolgatty Convention Centre on May 23rd, 2027.</p>
+            </div>
+
+            <!-- AUTHENTIC CAP BLANC CAMEO LACE FRAME WITH SCRATCH REVEAL -->
+            <div class="cameo-scratch-container">
+                <div class="cameo-frame-aspect-box">
+                    <!-- Couple Photograph (Underneath) -->
+                    <img src="assets/demo-couples/demo6-arjun-devika.jpg"
+                        alt="Arjun Menon &amp; Devika Nair" class="cameo-photo-base" id="couple-photo"
+                        fetchpriority="high">
+
+                    <!-- Authentic Blue Lace Porcelain Cameo Frame Art (Overneath) -->
+                    <img src="assets/amal-lakshmi/lace-frame-84.png" alt="" class="cameo-frame-artwork"
+                        aria-hidden="true" fetchpriority="high">
+
+                    <!-- Interactive Scratch Layer Canvas (Clipped to Cameo Oval) -->
+                    <div class="cameo-scratch-clipper" id="scratch-canvas-container">
+                        <canvas id="scratch-canvas" class="scratch-canvas"></canvas>
+                    </div>
+
+                    <!-- Pulsing "Scratch to reveal" Cue -->
+                    <div class="scratch-reveal-cue" id="scratch-prompt" aria-hidden="true">
+                        <span class="scratch-reveal-label">Scratch to<br>reveal</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION 3: SACRED HINDU UNION & LINEAGE (SEAMLESS FULL-BLEED GARDEN ARCH) -->
+        <section id="lineage" class="garden-lineage-full-section">
+            <!-- Upper SVG Art: Pine Canopy & Hanging Hydrangea Chandeliers (Edge to Edge) -->
+            <div class="garden-upper-svg-wrap">
+                <svg viewBox="0 0 1072 1056" class="garden-svg-upper-canvas" preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true">
+                    <image href="assets/amal-lakshmi/garden-canopy-top.png" width="1072" height="1056" />
+                </svg>
+            </div>
+
+            <!-- Middle Content: Seamlessly Merged on Exact Sky Background with Generous Space -->
+            <div class="garden-lineage-dynamic-content">
+                <!-- Sacred Hindu Invocatory Header -->
+                <div class="sacred-invocation-block">
+                    <span class="sacred-om-symbol">ॐ</span>
+                    <span class="sacred-invocation-text">॥ श्री गणेशाय नमः ॥</span>
+                    <span class="sacred-divine-tag">UNDER DIVINE BLESSINGS</span>
+                </div>
+
+                <!-- Groom's Details Block -->
+                <div class="lineage-person-block groom-side-block">
+                    <p class="lineage-place-tag">“Sreepadam”, Kowdiar, Thiruvananthapuram</p>
+                    <p class="lineage-parentage-line">
+                        <span class="lineage-rel-label">Son of</span>
+                        <strong>Mr. Ramachandran Menon</strong> &amp; <strong>Mrs. Geetha Ramachandran</strong>
+                    </p>
+                    <h3 class="lineage-couple-script-name">Arjun Menon</h3>
+                </div>
+
+                <!-- Auspicious Hindu Wedding Sacred Knot & Connector -->
+                <div class="sacred-wedding-knot-cluster" aria-hidden="true">
+                    <div class="sacred-divider-rule"></div>
+                    <div class="sacred-vivah-badge">
+                        <span class="sacred-shubh-vivah">॥ शुभ विवाह ॥</span>
+                        <span class="sacred-weds-script">weds</span>
+                        <span class="sacred-malayalam-blessing">സുമംഗലീ ഭവ</span>
+                    </div>
+                    <div class="sacred-divider-rule"></div>
+                </div>
+
+                <!-- Bride's Details Block -->
+                <div class="lineage-person-block bride-side-block">
+                    <h3 class="lineage-couple-script-name">Devika Nair</h3>
+                    <p class="lineage-parentage-line">
+                        <span class="lineage-rel-label">Daughter of</span>
+                        <strong>Dr. Venugopal Nair</strong> &amp; <strong>Mrs. Radhika Venugopal</strong>
+                    </p>
+                    <p class="lineage-address-text">
+                        “Pournami”, Panampilly Nagar<br>
+                        Kochi PO &ndash; 682036
+                    </p>
+                </div>
+
+                <!-- Sacred Cordial Footer Note -->
+                <p class="garden-lineage-cordial-note">
+                    Together with their families, cordially invite you to share in the joy and seek your blessings
+                </p>
+            </div>
+
+            <!-- Lower SVG Art: White Rose Bushes & Manicured Boxwood Hedge (Edge to Edge) -->
+            <div class="garden-lower-svg-wrap">
+                <svg viewBox="0 0 1072 488" class="garden-svg-lower-canvas" preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true">
+                    <image href="assets/amal-lakshmi/garden-roses-bottom.png" width="1072" height="488" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SECTION 4: CEREMONY & RECEPTION (AUTHENTIC RIVIERA SCALLOPED CARTOUCHE CARD) -->
+        <section id="ceremony" class="cap-section ceremony-riviera-section">
+
+            <!-- Scalloped Riviera Cartouche Card Wrapper -->
+            <div class="riviera-celebration-card-wrap">
+                <!-- Authentic Background Artwork with Hand-Painted Scalloped Cartouche & Villa Illustration -->
+                <img src="assets/amal-lakshmi/ceremony-card-cartouche.png"
+                    alt="Ceremony &amp; Reception Riviera Scalloped Card" class="riviera-cartouche-bg-art"
+                    loading="lazy">
+
+                <!-- Content Overlay Inside the Parchment Cartouche -->
+                <div class="riviera-cartouche-overlay">
+
+                    <!-- Header: Script Title & Subtitle -->
+                    <div class="cartouche-header-group">
+                        <span class="card-top-tag">SACRED UNION</span>
+                        <h2 class="cartouche-script-title">Ceremony &amp; Reception</h2>
+                        <div class="cartouche-celebrate-wrap">
+                            <span class="celebrate-line" aria-hidden="true"></span>
+                            <span class="cartouche-subtitle-tag">WHERE WE CELEBRATE</span>
+                            <span class="celebrate-line" aria-hidden="true"></span>
+                        </div>
+                    </div>
+
+                    <!-- Event 1: Auspicious Muhurtham Block -->
+                    <div class="cartouche-event-block cartouche-muhurtham-block">
+                        <span class="cartouche-event-badge">AUSPICIOUS MUHURTHAM</span>
+                        <div class="cartouche-day-name">SUNDAY</div>
+                        <div class="cartouche-date-row">
+                            <span class="cartouche-date-line" aria-hidden="true"></span>
+                            <span class="cartouche-date-number scale-up">23</span>
+                            <span class="cartouche-date-line right-slide" aria-hidden="true"></span>
+                        </div>
+                        <div class="cartouche-month-year">MAY 2027</div>
+                        <span class="cartouche-malayalam-date">(1202 Edavam 9)</span>
+                        <div class="cartouche-venue-title">Lulu Bolgatty</div>
+                        <p class="cartouche-venue-location">CONVENTION CENTRE &middot; BOLGATTY ISLAND, KOCHI</p>
+                        <p class="cartouche-time-highlight">09:45 AM &ndash; 10:30 AM</p>
+                        <div class="cartouche-event-links">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Lulu+Bolgatty+International+Convention+Centre+Kochi"
+                                target="_blank" rel="noopener noreferrer" class="btn-cartouche-pill btn-venue-maps"
+                                aria-label="Open Lulu Bolgatty in Google Maps">
+                                <svg class="venue-btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                                <span>GOOGLE MAPS</span>
+                            </a>
+                            <button type="button" class="btn-cartouche-pill btn-cal-action" id="btn-add-cal-muhurtham"
+                                aria-label="Add Auspicious Muhurtham to Calendar">
+                                <svg class="venue-btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <span>CALENDAR</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Delicate Inner Divider -->
+                    <div class="cartouche-inner-divider" aria-hidden="true"></div>
+
+                    <!-- Event 2: Wedding Reception Block -->
+                    <div class="cartouche-event-block cartouche-reception-block">
+                        <span class="cartouche-event-badge">WEDDING RECEPTION</span>
+                        <div class="cartouche-day-name">SATURDAY</div>
+                        <div class="cartouche-date-row">
+                            <span class="cartouche-date-line" aria-hidden="true"></span>
+                            <span class="cartouche-date-number scale-up">22</span>
+                            <span class="cartouche-date-line right-slide" aria-hidden="true"></span>
+                        </div>
+                        <div class="cartouche-month-year">MAY 2027</div>
+                        <span class="cartouche-malayalam-date">(1202 Edavam 8)</span>
+                        <div class="cartouche-venue-title">Lulu Bolgatty</div>
+                        <p class="cartouche-venue-location">CONVENTION CENTRE &middot; BOLGATTY ISLAND, KOCHI</p>
+                        <p class="cartouche-time-highlight">06:00 PM &ndash; 10:30 PM</p>
+                        <div class="cartouche-event-links">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Lulu+Bolgatty+International+Convention+Centre+Kochi"
+                                target="_blank" rel="noopener noreferrer" class="btn-cartouche-pill btn-venue-maps"
+                                aria-label="Open Lulu Bolgatty in Google Maps">
+                                <svg class="venue-btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                                <span>GOOGLE MAPS</span>
+                            </a>
+                            <button type="button" class="btn-cartouche-pill btn-cal-action" id="btn-add-cal-reception"
+                                aria-label="Add Wedding Reception to Calendar">
+                                <svg class="venue-btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <span>CALENDAR</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Delicate Bottom Divider & Address -->
+                    <div class="cartouche-address-block">
+                        <p class="cartouche-venue-address">
+                            Mulavukad, Bolgatty Island<br>
+                            Kochi, Kerala &ndash; 682504
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION 5: WEDDING PROGRAMME & TIMELINE -->
+        <section id="schedule" class="cap-section timeline-section">
+            <h3 class="schedule-script-title">Schedule</h3>
+            <p class="schedule-subtitle">CELEBRATION TIMELINE</p>
+
+            <!-- Vertical Chronological Timeline -->
+            <div class="timeline-container">
+                <div class="timeline-spine-line" aria-hidden="true"></div>
+
+                <!-- Day 1 Header -->
+                <div class="timeline-day-header">
+                    <span class="timeline-day-pill">DAY 1 · SATURDAY, 22 MAY 2027</span>
+                </div>
+
+                <!-- Event 1: Wedding Reception -->
+                <div class="timeline-item left-item">
+                    <div class="timeline-icon-wrap" aria-hidden="true">
+                        <img src="assets/amal-lakshmi/venue-illustration.png" alt=""
+                            class="timeline-decor-img decor-venue">
+                    </div>
+                    <div class="timeline-bubble">
+                        <span class="timeline-time">06:00 PM &ndash; 10:30 PM</span>
+                        <h4 class="timeline-heading">Wedding Reception &amp; Celebrations</h4>
+                        <p class="timeline-desc">Lulu Bolgatty International Convention Centre, Grand Hyatt Kochi</p>
+                    </div>
+                </div>
+
+                <!-- Day 2 Header -->
+                <div class="timeline-day-header day-2-header">
+                    <span class="timeline-day-pill auspicious-pill">DAY 2 · SUNDAY, 23 MAY 2027</span>
+                </div>
+
+                <!-- Event 2: Auspicious Muhurtham -->
+                <div class="timeline-item right-item muhurtham-timeline-highlight">
+                    <div class="timeline-icon-wrap" aria-hidden="true">
+                        <img src="assets/amal-lakshmi/umbrella.png" alt="" class="timeline-decor-img decor-umbrella">
+                    </div>
+                    <div class="timeline-bubble muhurtham-bubble">
+                        <span class="muhurtham-star-badge">🌟 AUSPICIOUS TIME</span>
+                        <span class="timeline-time time-bold">BETWEEN 09:45 AM &ndash; 10:30 AM</span>
+                        <h4 class="timeline-heading highlight-text">Auspicious Muhurtham</h4>
+                        <p class="timeline-desc">(1202 Edavam 9) Lulu Bolgatty International Convention Centre, Kochi</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DECORATIVE PINE & WHITE FLORAL GARLAND -->
+        <div class="pine-garland-divider-wrap" aria-hidden="true">
+            <img src="assets/amal-lakshmi/pine-floral-garland.png" alt="" class="pine-garland-divider-img"
+                loading="lazy">
+        </div>
+
+        <!-- SECTION 6: INVITATION FOOTER & SHARE -->
+        <footer class="cap-invitation-footer">
+            <div class="footer-crest-monogram">A &amp; D</div>
+            <h4 class="footer-thank-you">Thank You</h4>
+            <p class="footer-quote">
+                &ldquo;Your love, blessings and presence mean everything to us as we begin our new life together.&rdquo;
+            </p>
+            <p class="footer-couple-signature">Arjun Menon &amp; Devika Nair</p>
+
+            <!-- Created by Justvers with link www.justvers.com -->
+            <div class="footer-creator-credit">
+                <span class="creator-label">Created by</span>
+                <a href="https://www.justvers.com" target="_blank" rel="noopener noreferrer" class="creator-link">
+                    <span class="creator-name">justvers</span>
+                    <span class="creator-dot">&middot;</span>
+                    <span class="creator-url">www.justvers.com</span>
+                </a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Calendar Download Modal / Export Helper -->
+    <div id="calendar-modal" class="cal-modal-backdrop hidden" role="dialog" aria-modal="true"
+        aria-labelledby="cal-modal-title">
+        <div class="cal-modal-card">
+            <h4 id="cal-modal-title" class="cal-modal-title">Add to Calendar</h4>
+            <p id="cal-modal-desc" class="cal-modal-desc">Choose your calendar provider to save the wedding dates:</p>
+            <div class="cal-modal-options">
+                <a id="cal-google-link" href="#" target="_blank" rel="noopener noreferrer"
+                    class="btn-cal-provider btn-google-cal">
+                    <span>📅 Google Calendar</span>
+                </a>
+                <button type="button" id="btn-apple-ics" class="btn-cal-provider btn-apple-cal">
+                    <span>🍏 Apple Calendar / iCal (.ics)</span>
+                </button>
+            </div>
+            <button type="button" id="btn-close-cal-modal" class="btn-modal-close">Close</button>
+        </div>
+    </div>
+
+    <!-- JavaScript Engine -->
+    <script src="demo-6.js"></script>
+</body>
+
+</html>
