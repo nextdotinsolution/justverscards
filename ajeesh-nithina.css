@@ -5,14 +5,68 @@
 
 /* Hero Typography & Scroll Down Button Visibility Over Archway */
 .hero-typography-center {
-    margin-top: clamp(23vh, 27dvh, 30vh);
+    margin-top: clamp(33vh, 37dvh, 40vh);
+    left: 1.5%;
+    max-width: clamp(185px, 56%, 245px);
+    padding: 0 4px;
+}
+
+.hero-eyebrow-caps {
+    font-size: clamp(7px, 1.9vw, 8.5px);
+    letter-spacing: 0.18em;
+    margin-bottom: 5px;
+    white-space: nowrap;
+}
+
+.hero-names-block {
+    margin-bottom: 4px;
+}
+
+/* Rich readable olive-gold lustre (prevents letters fading into white sky) */
+.hero-couple-name {
+    font-size: clamp(21px, 5.5vw, 27px);
+    line-height: 1.12;
+    color: #27371E;
+    background: linear-gradient(
+        115deg,
+        #1D2B16 0%,
+        #354929 25%,
+        #8C6318 45%,
+        #B58932 52%,
+        #354929 72%,
+        #1D2B16 100%
+    );
+    background-size: 240% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-ampersand-sign {
+    font-size: clamp(15px, 4vw, 19px);
+    margin: -2px 0;
+}
+
+.hero-date-cluster {
+    margin-top: 5px;
+    gap: 5px;
+    font-size: clamp(8px, 2.1vw, 10px);
+    letter-spacing: 0.14em;
+    white-space: nowrap;
+}
+
+.hero-date-day {
+    font-size: clamp(12.5px, 3.2vw, 15px);
 }
 
 .hero-venue-hint {
-    font-size: clamp(10.5px, 2.7vw, 12px);
+    margin-top: 5px;
+    font-size: clamp(7.2px, 1.95vw, 9px);
     font-weight: 700;
-    letter-spacing: 0.11em;
-    color: #364B2E;
+    line-height: 1.45;
+    letter-spacing: 0.06em;
+    color: #2E3D23;
+    white-space: nowrap;
 }
 
 /* High-Visibility Frosted Porcelain Scroll Down Pill on Hero */
