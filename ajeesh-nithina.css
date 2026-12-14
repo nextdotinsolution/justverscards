@@ -5,7 +5,7 @@
 
 /* Hero Typography & Scroll Down Button Visibility Over Archway */
 .hero-typography-center {
-    margin-top: clamp(33vh, 37dvh, 40vh);
+    margin-top: clamp(31vh, 35dvh, 38vh);
     left: 1.5%;
     max-width: clamp(185px, 56%, 245px);
     padding: 0 4px;
@@ -59,8 +59,26 @@
     font-size: clamp(12.5px, 3.2vw, 15px);
 }
 
+.hero-time-tag {
+    margin-top: 4px;
+    font-family: var(--font-sans);
+    font-size: clamp(7.5px, 2vw, 9.5px);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #8C6318;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.85);
+    opacity: 0;
+}
+
+.invitation-revealed .hero-typography-center .hero-time-tag.fade-in-up,
+.hero.hero-active .hero-typography-center .hero-time-tag.fade-in-up {
+    animation: heroDateFadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) 1.3s both;
+}
+
 .hero-venue-hint {
-    margin-top: 5px;
+    margin-top: 4px;
     font-size: clamp(7.2px, 1.95vw, 9px);
     font-weight: 700;
     line-height: 1.45;
