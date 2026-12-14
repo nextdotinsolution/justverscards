@@ -639,6 +639,9 @@
     /* ==========================================================================
        8. LIVING SCROLL REVEAL OBSERVER ENGINE
        ========================================================================== */
+    let scrollRevealInitialized = false;
+    let updateFloatingCueFn = null;
+
     function initScrollReveal() {
         const targets = document.querySelectorAll(
             '.reveal-anim, .reveal-fade-up, .reveal-zoom, .reveal-left, .reveal-right, .scale-up, ' +
@@ -664,6 +667,13 @@
                 }
             });
         }
+
+        if (scrollRevealInitialized) {
+            checkElements();
+            if (updateFloatingCueFn) updateFloatingCueFn();
+            return;
+        }
+        scrollRevealInitialized = true;
 
         if ('IntersectionObserver' in window) {
             const observer = new IntersectionObserver((entries, obs) => {
@@ -708,6 +718,33 @@
                 }
             };
             btnDiscover.addEventListener('click', handleDiscover);
+        }
+
+        // Floating Scroll Down Cue: visible across mid-page sections until bottom footer
+        const floatingScrollCue = document.getElementById('floating-scroll-cue');
+        if (floatingScrollCue) {
+            updateFloatingCueFn = () => {
+                if (!document.body.classList.contains('invitation-revealed')) {
+                    floatingScrollCue.classList.remove('visible');
+                    return;
+                }
+                const scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+                const vh = window.innerHeight || document.documentElement.clientHeight || 800;
+                const docHeight = document.documentElement.scrollHeight;
+                const pastHero = scrollY > vh * 0.35;
+                const nearBottom = scrollY + vh >= docHeight - 240;
+                floatingScrollCue.classList.toggle('visible', pastHero && !nearBottom);
+            };
+
+            floatingScrollCue.addEventListener('click', () => {
+                const vh = window.innerHeight || document.documentElement.clientHeight || 800;
+                window.scrollBy({ top: Math.round(vh * 0.82), behavior: 'smooth' });
+                setTimeout(checkElements, 400);
+            });
+
+            window.addEventListener('scroll', updateFloatingCueFn, { passive: true });
+            window.addEventListener('resize', updateFloatingCueFn, { passive: true });
+            updateFloatingCueFn();
         }
     }
 

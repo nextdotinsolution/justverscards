@@ -3,6 +3,118 @@
    Wedding Reception · Sunday, 14 February 2027 · TKB Auditorium, Malappuram
    ========================================================================== */
 
+/* Hero Typography & Scroll Down Button Visibility Over Archway */
+.hero-typography-center {
+    margin-top: clamp(23vh, 27dvh, 30vh);
+}
+
+.hero-venue-hint {
+    font-size: clamp(10.5px, 2.7vw, 12px);
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    color: #364B2E;
+}
+
+/* High-Visibility Frosted Porcelain Scroll Down Pill on Hero */
+.hero-discover-btn {
+    position: relative;
+    z-index: 20;
+    margin-bottom: max(30px, 5dvh);
+    flex-direction: row;
+    gap: 7px;
+    padding: 9px 20px 9px 22px;
+    background: rgba(252, 250, 247, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(200, 168, 107, 0.78);
+    border-radius: 999px;
+    box-shadow: 0 4px 18px rgba(34, 46, 26, 0.22), 0 0 12px rgba(255, 255, 255, 0.75);
+    color: #222E1A;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.8s ease 0.85s, transform 0.8s ease 0.85s, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.invitation-revealed .hero-discover-btn,
+.hero.hero-active .hero-discover-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-discover-btn:hover {
+    background: #FFFFFF;
+    box-shadow: 0 6px 22px rgba(34, 46, 26, 0.3);
+    transform: translateY(-2px);
+}
+
+.hero-discover-btn .discover-text {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #222E1A;
+}
+
+.hero-discover-btn .discover-chevron {
+    width: 15px;
+    height: 15px;
+    stroke: #8C6318;
+    stroke-width: 2.5;
+}
+
+/* Floating Scroll Down Cue (Visible while scrolling until footer) */
+.floating-scroll-cue {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%) translateY(14px);
+    z-index: 95;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 18px 8px 20px;
+    background: rgba(252, 250, 247, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(200, 168, 107, 0.75);
+    border-radius: 999px;
+    box-shadow: 0 4px 18px rgba(34, 46, 26, 0.2);
+    color: #222E1A;
+    font-family: var(--font-sans);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.35s ease, visibility 0.35s ease, transform 0.35s ease, background 0.25s ease;
+}
+
+.floating-scroll-cue.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
+}
+
+.floating-scroll-cue:hover {
+    background: #FFFFFF;
+    box-shadow: 0 6px 22px rgba(34, 46, 26, 0.28);
+}
+
+.floating-scroll-chevron {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: #8C6318;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    animation: chevronBounce 1.8s ease-in-out infinite;
+}
+
 /* Cameo Portrait Positioning for Full-Height 3:4 Photo Inside Oval Frame */
 .cameo-photo-base {
     object-position: 48% center;
@@ -28,7 +140,10 @@
 }
 
 .single-event-overlay .cartouche-venue-title {
-    font-size: clamp(24px, 6.4cqi, 33px);
+    font-family: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(20px, 5.4cqi, 27px);
+    font-weight: 600;
+    letter-spacing: 0.03em;
     margin-top: clamp(3px, 0.7cqi, 6px);
 }
 

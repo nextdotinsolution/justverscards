@@ -43,7 +43,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Pinyon+Script&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Pinyon+Script&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://use.typekit.net/niy7fdy.css">
 
@@ -66,6 +66,14 @@
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <path class="audio-wave wave-1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path class="audio-wave wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+    </button>
+
+    <!-- Floating Scroll Down Cue (Visible until bottom of page) -->
+    <button type="button" id="floating-scroll-cue" class="floating-scroll-cue" aria-label="Scroll Down">
+        <span class="floating-scroll-label">Scroll Down</span>
+        <svg class="floating-scroll-chevron" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
         </svg>
     </button>
 
@@ -124,9 +132,9 @@
                 <p class="hero-venue-hint fade-in-up">TKB Auditorium<br>Pattarnadakkav, Malappuram</p>
             </div>
 
-            <!-- Discover Chevron Button -->
-            <a href="#countdown" class="hero-discover-btn" id="btn-discover" aria-label="Discover Reception Details">
-                <span class="discover-text">DISCOVER</span>
+            <!-- Scroll Down Button -->
+            <a href="#countdown" class="hero-discover-btn" id="btn-discover" aria-label="Scroll Down to Reception Details">
+                <span class="discover-text">SCROLL DOWN</span>
                 <svg class="discover-chevron" viewBox="0 0 24 24">
                     <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
